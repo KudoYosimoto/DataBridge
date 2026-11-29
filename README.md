@@ -1,8 +1,10 @@
 # DataBridge
 
+[![tests](https://github.com/KudoYosimoto/DataBridge/actions/workflows/test.yml/badge.svg)](https://github.com/KudoYosimoto/DataBridge/actions/workflows/test.yml)
+
 **DataBridge** is a command-line application for reading, validating, transforming, and converting structured data files between different formats.
 
-The project is built with JavaScript and Node.js using a modular architecture.
+The project is built with JavaScript and Node.js using a modular architecture. It is a finished solo project: readers and writers for CSV, JSON, XML and Excel, a config-driven validator, and 226 automated tests. A reviewer can start at `src/index.js` and follow one command (`validate` or `convert`) through detection, validation and output.
 
 ## Features
 
@@ -214,8 +216,7 @@ DataBridge/
 ├── DOCS/
 ├── reports/
 ├── README.md
-├── TEAM.md
-├── CONTRIBUTIONS.md
+├── LICENSE
 └── package.json
 ```
 
@@ -232,8 +233,6 @@ Additional project documentation:
 | [User Manual](DOCS/User_Manual.md) | Instructions for application users |
 | [Test Plan](DOCS/Test_Plan.md) | Testing strategy and scenarios |
 | [Test Report](DOCS/Test_Report.md) | Test execution results |
-| [Team](TEAM.md) | Project organization |
-| [Contributions](CONTRIBUTIONS.md) | Development standards |
 
 ## Architecture Principles
 
@@ -257,13 +256,13 @@ DataBridge follows these principles:
 
 ## Project Status
 
-The project includes the main readers, writers, validators, converters, reporters, CLI commands, and automated tests.
+Readers, writers, validators, converters, reporters, CLI commands and the test suite are in place. `npm test` runs 226 tests.
 
-Final verification and documentation review are part of the project completion process.
+The tool expects flat records. Nested JSON and XML are rejected on purpose: the config language describes a single row, not a tree.
 
 ## License
 
-This project was developed for educational purposes.
+[MIT](LICENSE). The project was built as a solo learning project and is free to read and run.
 
 
 ## CSV options
