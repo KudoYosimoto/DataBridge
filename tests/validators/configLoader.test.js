@@ -422,7 +422,7 @@ test('throws an error when min_length is greater than max_length', async () => {
 });
 
 
-test('loads the fields array format from the assignment', async () => {
+test('loads fields given as a list of objects', async () => {
     const config = `fields:
   - name: id
     type: integer
